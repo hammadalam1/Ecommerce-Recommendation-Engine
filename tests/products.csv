@@ -1,0 +1,31 @@
+product_id,product_name,category,price,rating,stock,description
+1,iPhone 13,electronics,450,4.5,10,Latest Apple smartphone
+2,Samsung TV,electronics,600,4.2,5,Smart LED TV
+3,Headphones,electronics,100,4.0,0,Noise cancelling headphones
+4,Sofa,furniture,300,4.3,2,Comfortable 3-seat sofa
+5,Laptop,electronics,800,4.8,3,High performance laptop
+6,Chair,furniture,150,3.9,0,Wooden dining chair
+7,Air Conditioner,electronics,700,4.4,4,Energy efficient AC
+8,Microwave Oven,electronics,250,4.1,6,Compact kitchen microwave
+9,Coffee Maker,electronics,120,4.0,8,Automatic coffee machine
+10,Dining Table,furniture,500,4.6,1,Solid wood dining table
+11,Bookshelf,furniture,200,4.2,7,5-tier wooden bookshelf
+12,Washing Machine,electronics,650,4.3,3,Fully automatic washing machine
+13,Refrigerator,electronics,900,4.7,2,Double door fridge
+14,Bed Frame,furniture,400,4.4,5,Queen size bed frame
+15,Smart Watch,electronics,180,4.1,9,Fitness tracking smartwatch
+16,Tablet,electronics,300,4.2,6,10-inch Android tablet
+17,Desk,furniture,220,4.0,4,Office study desk
+18,Monitor,electronics,270,4.5,5,24-inch Full HD monitor
+19,Gaming Console,electronics,550,4.6,2,Next-gen gaming console
+20,Wardrobe,furniture,750,4.3,1,Spacious 3-door wardrobe
+21,Blender,electronics,90,3.8,10,Kitchen blender
+22,Office Chair,furniture,280,4.4,6,Ergonomic office chair
+23,Router,electronics,130,4.0,12,High speed WiFi router
+24,Power Bank,electronics,60,3.9,15,10000mAh power bank
+25,TV Stand,furniture,180,4.1,3,Modern TV cabinet
+26,Speaker,electronics,140,4.2,7,Bluetooth portable speaker
+27,Camera,electronics,1000,4.9,2,Professional DSLR camera
+28,Side Table,furniture,120,4.0,8,Wooden bedside table
+29,Keyboard,electronics,80,3.7,20,Mechanical keyboard
+30,Mattress,furniture,350,4.5,4,Memory foam mattress
